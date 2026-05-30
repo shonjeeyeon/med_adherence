@@ -103,7 +103,7 @@ else:
 
     metric_col1.metric("Adherence Rate", f"{adherence_rate:.1f}%")
     metric_col2.metric("Average Age", f"{avg_age:.1f}")
-    metric_col3.metric("Insurance Coverage Rate", f"{coverage_rate:.1f} mg")
+    metric_col3.metric("Insurance Coverage Rate", f"{coverage_rate:.1f}%")
 
 # Display adherence rate by med type
     st.subheader("Adherence Rate by Medication Type")
