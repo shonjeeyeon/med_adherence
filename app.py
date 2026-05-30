@@ -93,17 +93,17 @@ st.header("3. Summary Statistics and Visual Insights")
 if len(filtered_df) == 0:
     st.warning("No rows match the current filters. Try expanding the age range or changing the medication filter.")
 
-# Calculate the adherence rate, mean age, and mean dosage
+# Calculate the adherence rate, mean age, and insurance coverage rate
 else:
     metric_col1, metric_col2, metric_col3 = st.columns(3)
 
     adherence_rate = filtered_df["Adherence"].mean() * 100
     avg_age = filtered_df["Age"].mean()
-    avg_dosage = filtered_df["Dosage_mg"].mean()
+    coverage_rate = filtered_df["Insurance_Coverage"].mean() *100
 
     metric_col1.metric("Adherence Rate", f"{adherence_rate:.1f}%")
     metric_col2.metric("Average Age", f"{avg_age:.1f}")
-    metric_col3.metric("Average Dosage", f"{avg_dosage:.1f} mg")
+    metric_col3.metric("Insurance Coverage Rate", f"{coverage_rate:.1f} mg")
 
 # Display adherence rate by med type
     st.subheader("Adherence Rate by Medication Type")
